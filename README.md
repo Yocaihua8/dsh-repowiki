@@ -4,6 +4,14 @@
 
 为本地代码仓库生成**带源码行号依据**的 DeepWiki 式多页维基与知识卡片，在 DSH 原生面板中阅读，并可自动为后续主会话注入项目上下文。
 
+## 界面预览
+
+![Wiki 阅读与 Mermaid 架构图](assets/repowiki-reading.png)
+
+![已核验知识卡片](assets/repowiki-cards.png)
+
+![项目生成设置与协作子代理配置](assets/repowiki-settings.png)
+
 ## 核心特性
 
 - **多视角阅读路线**：一套 Wiki 共享正文，内置「使用项目 / 接手开发 / 深入维护」三条阅读路线，切换路线不重新调用模型。
